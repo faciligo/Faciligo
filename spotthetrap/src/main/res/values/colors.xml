@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bleu">#1F4E8C</color>
+    <color name="vert">#2E7D4F</color>
+    <color name="orange">#C66A12</color>
+    <color name="rouge">#B3261E</color>
+    <color name="violet">#6A3FA0</color>
+    <color name="blanc">#FFFFFF</color>
+    <color name="texte">#1E1E1E</color>
+    <color name="texte_systeme">#5F5F5F</color>
+    <color name="fond_carte">#FFFFFF</color>
+    <color name="fond_extrait">#F1EFEA</color>
+    <color name="bordure">#E2DED5</color>
+    <color name="fond">#F6F4EF</color>
+    <color name="fond_verdict_ok">#E3F2E8</color>
+    <color name="fond_verdict_alerte">#FDEBD9</color>
+    <!-- Icône -->
+    <color name="icone_fond">#1F3A5F</color>
+</resources>

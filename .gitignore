@@ -1,0 +1,16 @@
+# Android / Gradle
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+out/
+local.properties
+*.apk
+*.aab
+*.apks
+
+# Clés de signature : jamais dans le dépôt
+keystore/
+keystore.properties
+google-services.json

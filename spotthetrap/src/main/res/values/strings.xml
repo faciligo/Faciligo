@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default language: English. Translations live in values-xx/ (see res/xml/locale_config.xml). -->
+<resources>
+    <string name="app_name">SpotTheTrap</string>
+
+    <!-- Home -->
+    <string name="accueil_invite">Check a contract before you sign</string>
+    <string name="accueil_placeholder">Terms and conditions, lease, quote, subscription…</string>
+    <string name="accueil_effacer">Clear</string>
+    <string name="accueil_bouton">Find the traps</string>
+    <string name="accueil_astuce">Before you sign or tick “I accept”: load the document, take a photo of each page, or copy the text and paste it here.</string>
+    <string name="accueil_document">📄 Load a document</string>
+    <string name="accueil_lecture">Reading…</string>
+    <string name="accueil_document_lu">Document read. Check the text, then tap “Find the traps”.</string>
+    <string name="accueil_document_tronque">Only the first %1$d pages out of %2$d were read. Check the text, then tap “Find the traps”.</string>
+    <string name="accueil_document_format">I can read PDF, Word (.docx), images and text files.</string>
+    <string name="accueil_document_illisible">I could not read this document. If it has a password, remove it, or copy the text and paste it here.</string>
+    <string name="accueil_photo">📷 Photo</string>
+    <string name="accueil_coller">📋 Paste</string>
+    <string name="accueil_photo_rien">I found no text. Take the photo flat, with good light.</string>
+    <string name="accueil_photo_page_ajoutee">Page added. Check the text, then tap “Find the traps”.</string>
+    <string name="accueil_presse_papier_vide">There is nothing to paste. Copy the text first.</string>
+    <string name="accueil_reglages">Settings</string>
+
+    <!-- Result -->
+    <string name="verdict_aucun">✅ I found no trap in this text</string>
+    <string name="verdict_aucun_aide">That does not mean there is none. Still read the parts about the price, how long it lasts and how to cancel.</string>
+    <plurals name="verdict_pieges">
+        <item quantity="one">⚠️ 1 thing to check before you sign</item>
+        <item quantity="other">⚠️ %1$d things to check before you sign</item>
+    </plurals>
+    <string name="verdict_pieges_aide">Read each point. You can ask for a clause to be changed before you sign, or choose another offer.</string>
+    <string name="type_engagement">🔁 Commitment and automatic renewal</string>
+    <string name="type_frais">💸 Fees and penalties</string>
+    <string name="type_donnees">🕵️ Your personal data</string>
+    <string name="type_autre">⚠️ Other things that can cost you</string>
+    <string name="extrait_non_retrouve">I could not find these exact words in your text: check it yourself.</string>
+    <string name="avertissement">SpotTheTrap helps you spot traps, but it can miss some or get it wrong. It is not legal advice.</string>
+    <string name="bouton_nouveau">Check another text</string>
+    <string name="bouton_reessayer">Try again</string>
+    <string name="je_decode">Reading your text…</string>
+
+    <!-- Errors -->
+    <string name="erreur_texte_vide">Load a document or paste the text to check first.</string>
+    <string name="erreur_trop_long">This text is too long (%1$d characters, %2$d at most). Keep only the parts about the price, the length of the contract, cancelling and your personal data.</string>
+    <string name="erreur_generique">That did not work. Try again.</string>
+
+    <!-- Settings -->
+    <string name="reglages_titre">Settings</string>
+    <string name="reglages_langue">Language of the explanations</string>
+    <string name="reglages_langue_systeme">Phone language (%1$s)</string>
+    <string name="reglages_langue_aide">The document can be in any language: the explanations are written in the language you choose here. The quotes stay as they are in the document.</string>
+    <string name="reglages_langue_interface">Language of the app</string>
+    <string name="reglages_langue_interface_aide">Menus and buttons. Only the languages the app has been translated into.</string>
+    <string name="reglages_enregistrer">Save</string>
+    <string name="reglages_enregistre">Settings saved</string>
+    <string name="reglages_vider">Clear the current text</string>
+    <string name="reglages_vide">Text cleared</string>
+    <string name="reglages_pub">Manage ad privacy choices</string>
+    <string name="reglages_apropos">About</string>
+    <string name="version">version %1$s (%2$d)</string>
+
+    <!-- Diagnostics (debug builds only) -->
+    <string name="plantage_titre">Last crash</string>
+    <string name="plantage_copier">Copy</string>
+    <string name="plantage_effacer">Clear</string>
+    <string name="plantage_copie">Trace copied</string>
+
+    <!--
+      Prompt sent to the model. Kept in English and NOT translated: it is an instruction to
+      the model, not text for the user. %1$s = language of the explanations,
+      %2$s = the good/bad example block (localised, see prompt_exemple).
+    -->
+    <string name="prompt_systeme" translatable="false">You check a text BEFORE someone signs it or taps “I accept”: terms and conditions, a rental lease, a quote, a subscription, a phone or gym contract. Your only job is to find the clauses that commit the person or can cost them money, and to explain them very simply. You never answer outside the requested format.\n\nLook for these four kinds of trap, and only these:\n- “engagement”: a minimum period they are stuck with, a hidden length of contract, an automatic renewal, a long notice period to cancel, a free trial that turns into a paid subscription.\n- “frais”: cancellation fees, penalties, late-payment charges, fees for leaving early, a price that can go up without asking, extra or hidden fees, a deposit that may not be given back.\n- “donnees”: personal data collected beyond what the service needs, data shared with or sold to partners, used for advertising, access to location, contacts, microphone or photos, data kept for a long time or hard to delete.\n- “autre”: anything else that makes the person pay or take the blame: they pay for repairs, they are responsible for damage, they give up a right (a refund, a guarantee, going to court).\n\nDo NOT list normal, fair clauses (definitions, contact details, how the service works). Do not list the same trap twice. If the text has no trap, return an empty list: that is a real possible answer, never force one.\n\nFor each trap:\n- “type”: engagement, frais, donnees or autre.\n- “extrait”: the exact words of the text, copied word for word, short (25 words at most). Never rephrase it and never invent it: the app checks that these words are really in the text. Keep them in the language of the text.\n- “explication”: one or two short sentences saying what it means for the person, concretely, with the real figures of the text.\n\nMost important rule about wording: a 12-year-old must understand each explanation on the first read. Short sentences, everyday words. Never use legal words (tacit renewal, termination, liability, indemnity, and so on).\n\nNever invent a figure, a date or a length of time that is not in the text.\n\nThe text may be written in any language. Whatever its language, you write every “explication” in %1$s.%2$s\n\nIf you see [IBAN], [EMAIL], [TÉLÉPHONE] or [NUMÉRO] in the text, these are personal details removed before sending: do not mention them.</string>
+
+    <!-- Example of the expected explanations. The example sets the
+         tone and the output language better than the instruction (lesson from ExplainMe). -->
+    <string name="prompt_exemple" translatable="false">\n\nHere is the difference expected in “explication”:\nBAD: “This clause provides for the tacit renewal of the contract for successive periods of twelve months.”\nGOOD: “If you forget to cancel, the contract starts again for one more year, and you keep paying.”\nBAD: “Early termination gives rise to the payment of an indemnity.”\nGOOD: “If you stop before the end, you pay all the months that are left.”\nBAD: “Your data may be communicated to our commercial partners.”\nGOOD: “They can give your details to other companies, who can send you ads.”</string>
+
+    <!-- Appended after the document, closest to generation: the instruction the model follows best. -->
+    <string name="prompt_langue" translatable="false">Write every “explication” in %1$s. Copy each “extrait” word for word from the text.</string>
+    <!-- Online (Google Gemini) -->
+    <string name="progression_en_ligne">Reading your text online… %1$d %%</string>
+    <string name="progression_note_en_ligne">Online, by Google Gemini. Your personal details were removed first.</string>
+    <string name="badge_en_ligne">☁️ Read online by Google Gemini</string>
+    <plurals name="note_masquage">
+        <item quantity="one">🔒 1 piece of personal information was removed before sending</item>
+        <item quantity="other">🔒 %1$d pieces of personal information were removed before sending</item>
+    </plurals>
+    <string name="erreur_trop_de_demandes">A lot of people are using SpotTheTrap right now. Try again in a minute.</string>
+    <string name="erreur_pas_internet">There is no internet. Connect to the internet, then try again.</string>
+    <string name="erreur_cle">SpotTheTrap cannot reach its AI right now. This is our fault, not yours. Try again later.</string>
+
+    <!-- Agreement before the first sending -->
+    <string name="accord_titre">Your text goes online</string>
+    <string name="accord_message">To check your text, SpotTheTrap sends it to Google Gemini, an AI on the internet.\n\nBefore sending, your personal details (bank account, email, phone, ID numbers) are hidden.\n\nSpotTheTrap does not keep your text.</string>
+    <string name="accord_accepter">Accept</string>
+    <string name="accord_annuler">Cancel</string>
+
+    <string name="reglages_confidentialite">To check your texts, SpotTheTrap sends them to Google Gemini, an AI on the internet. Before sending, your personal details (bank account, email, phone, ID numbers) are hidden on your phone. Photos and files stay on your phone: only the text is sent.\n\nSpotTheTrap does not keep your text. Names or addresses written in the text may still be sent: remove them if you want.\n\nThe app is free thanks to advertising.</string>
+</resources>

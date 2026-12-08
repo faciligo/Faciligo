@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Langue de la fiche : indépendante de la langue du document et de l'interface -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/reglages_langue"
+            android:textColorHint="@color/texte_systeme"
+            app:boxBackgroundColor="@color/fond"
+            app:hintTextColor="@color/texte">
+
+            <AutoCompleteTextView
+                android:id="@+id/champ_langue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none"
+                android:textColor="@color/texte" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/reglages_langue_aide"
+            android:textColor="@color/texte_systeme"
+            android:textSize="13sp" />
+
+        <!-- Langue de l'interface : limitée aux traductions fournies (locale_config.xml) -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="@string/reglages_langue_interface"
+            android:textColorHint="@color/texte_systeme"
+            app:boxBackgroundColor="@color/fond"
+            app:hintTextColor="@color/texte">
+
+            <AutoCompleteTextView
+                android:id="@+id/champ_langue_interface"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none"
+                android:textColor="@color/texte" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/reglages_langue_interface_aide"
+            android:textColor="@color/texte_systeme"
+            android:textSize="13sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_enregistrer"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:text="@string/reglages_enregistrer" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_vider"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/reglages_vider" />
+
+        <!-- Point d'accès exigé par la politique AdMob/RGPD pour revoir son consentement.
+             Visible seulement si UserMessagingPlatform juge que ça s'applique (EEA). -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_confidentialite_pub"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/reglages_pub"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/reglages_apropos"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/reglages_confidentialite"
+            android:textColor="@color/texte_systeme"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/texte_version"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textColor="@color/texte_systeme"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

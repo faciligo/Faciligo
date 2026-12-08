@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Traduction des libellés de la fiche uniquement (langue de sortie, pas de l'interface :
+     voir Prefs.LANGUES). Non relue par une personne native — à vérifier avant publication.
+
+     La note de masquage évite d'accorder « information(s) » au nombre (déclinaisons russes
+     complexes) en tournant la phrase comme une liste : « Retiré : X données personnelles »
+     plutôt que « X données ont été retirées », correct dans toutes les catégories. -->
+<resources>
+    <string name="fiche_resume_titre">💡 Коротко</string>
+    <string name="fiche_points_titre">📌 Важные детали</string>
+    <string name="fiche_action_titre">⚡ Что делать</string>
+    <string name="fiche_echeance_titre">📅 Срок</string>
+    <string name="fiche_montant_titre">💰 Деньги</string>
+    <string name="fiche_pas_dechance">Без срока</string>
+    <string name="fiche_pas_montant">Без денег</string>
+    <plurals name="note_masquage">
+        <item quantity="one">🔒 Убрано перед отправкой: %1$d личных данных</item>
+        <item quantity="few">🔒 Убрано перед отправкой: %1$d личных данных</item>
+        <item quantity="many">🔒 Убрано перед отправкой: %1$d личных данных</item>
+        <item quantity="other">🔒 Убрано перед отправкой: %1$d личных данных</item>
+    </plurals>
+</resources>

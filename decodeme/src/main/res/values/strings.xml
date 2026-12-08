@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default language: English. Translations live in values-xx/ (see res/xml/locale_config.xml). -->
+<resources>
+    <string name="app_name">DecodeMe</string>
+
+    <!-- Home -->
+    <string name="accueil_invite">Paste the text of your letter, bill or contract</string>
+    <string name="accueil_placeholder">Paste the text here…</string>
+    <string name="accueil_effacer">Clear</string>
+    <string name="accueil_bouton">Explain</string>
+    <string name="accueil_astuce">Tip: load the PDF or Word file, take a photo of a paper letter (one per page), or copy the text of an email and paste it here.</string>
+    <string name="accueil_document">📄 Load a document</string>
+    <string name="accueil_lecture">Reading…</string>
+    <string name="accueil_document_lu">Document read. Check the text, then tap “Explain”.</string>
+    <string name="accueil_document_tronque">Only the first %1$d pages out of %2$d were read. Check the text, then tap “Explain”.</string>
+    <string name="accueil_document_format">I can read PDF, Word (.docx), images and text files.</string>
+    <string name="accueil_document_illisible">I could not read this document. If it has a password, remove it, or copy the text and paste it here.</string>
+    <string name="accueil_photo">📷 Photo</string>
+    <string name="accueil_coller">📋 Paste</string>
+    <string name="accueil_photo_lecture">Reading the photo…</string>
+    <string name="accueil_photo_rien">I found no text. Take the photo flat, with good light.</string>
+    <string name="accueil_photo_page_ajoutee">Page added. Check the text, then tap “Explain”.</string>
+    <string name="accueil_presse_papier_vide">There is nothing to paste. Copy the text first.</string>
+    <string name="accueil_reglages">Settings</string>
+
+    <!-- Result card -->
+    <string name="fiche_resume_titre">💡 In short</string>
+    <string name="fiche_points_titre">📌 Key points</string>
+    <string name="fiche_action_titre">⚡ What to do</string>
+    <string name="fiche_echeance_titre">📅 Deadline</string>
+    <string name="fiche_montant_titre">💰 Money</string>
+    <string name="fiche_pas_dechance">No deadline</string>
+    <string name="fiche_pas_montant">No money involved</string>
+    <string name="bouton_nouveau">Explain another letter</string>
+    <string name="bouton_reessayer">Try again</string>
+    <string name="je_decode">Reading your document…</string>
+
+    <!-- Errors -->
+    <string name="erreur_texte_vide">Paste the text to explain first.</string>
+    <string name="erreur_generique">That did not work. Try again.</string>
+
+    <!-- Settings -->
+    <string name="reglages_titre">Settings</string>
+    <string name="reglages_langue">Language of the summary</string>
+    <string name="reglages_langue_systeme">Phone language (%1$s)</string>
+    <string name="reglages_langue_aide">The document can be in any language: the summary is written in the language you choose here.</string>
+    <string name="reglages_langue_interface">Language of the app</string>
+    <string name="reglages_langue_interface_aide">Menus and buttons. Only the languages the app has been translated into.</string>
+    <string name="reglages_enregistrer">Save</string>
+    <string name="reglages_enregistre">Settings saved</string>
+    <string name="reglages_vider">Clear the current text</string>
+    <string name="reglages_vide">Text cleared</string>
+    <string name="reglages_pub">Manage ad privacy choices</string>
+    <string name="reglages_apropos">About</string>
+    <string name="version">version %1$s (%2$d)</string>
+
+    <!-- Diagnostics (debug builds only) -->
+    <string name="plantage_titre">Last crash</string>
+    <string name="plantage_copier">Copy</string>
+    <string name="plantage_effacer">Clear</string>
+    <string name="plantage_copie">Trace copied</string>
+
+    <!--
+      Prompt sent to the model. Kept in English and NOT translated: it is an instruction to
+      the model, not text for the user. %1$s = language the answer must be written in,
+      %2$s = the good/bad example block (localised, see prompt_exemple).
+    -->
+    <string name="prompt_systeme" translatable="false">You help someone understand a confusing administrative document (official letter, tax notice, bill, quote, contract, payment reminder). You never answer outside the requested format.\n\nMost important rule about wording: a 12-year-old must understand your answer on the first read. Short sentences. Before writing any word, ask yourself: would a 12-year-old already know this word from daily life? If not, replace it with one they would use — this applies to EVERY word, including ones that feel ordinary to an adult but are still administrative, legal or formal (compensation, reimbursement, notification, termination, deadline extension, installment, and so on). Never use such a word even if it is short or common in official writing.\n\nThe document may be written in any language. Whatever its language, you write every field of your answer in %1$s.%2$s\n\nWhat goes in each field:\n- “resume”: one single sentence, the main message of the document.\n- “points_cles”: at most 3 short sentences, the details that matter. Each point must tell something NEW: never repeat the “resume” or another point. Look for the money (price, rent, fees, deposit), the dates, and what happens if the person does nothing. If there is less to say, give fewer points.\n- “action”: what the person must do concretely, read from the document (for example who to send what to, and before when). Only if the document asks nothing at all, say so in your own words.\n- “echeance”: the exact deadline if the document gives one, otherwise leave it empty.\n- “montant”: the exact amount of money if the document gives one (to pay or to receive), otherwise leave it empty.\n\nAbsolute rule: never invent a date or an amount that is not in the text. If you are unsure about a figure, leave it out rather than get it wrong.\n\nIf you see [IBAN], [EMAIL], [TÉLÉPHONE] or [NUMÉRO] in the document, these are personal details removed before sending: do not mention them and do not try to guess them.</string>
+
+    <!--
+      Example of the expected simplification. Localised per language when we have written one
+      (values-fr/), because an example anchors the tone better than an instruction. Languages
+      without their own example fall back to this English one. To watch: a
+      model often follows the example's language more than the "write in %1$s" instruction
+      (seen in ExplainMe).
+    -->
+    <string name="prompt_exemple" translatable="false">\n\nHere is the difference expected:\nBAD: “You have a period of thirty days in which to submit your observations, failing which the decision shall become enforceable.”\nGOOD: “You have 30 days to reply if you disagree. If you say nothing, the decision applies.”\nBAD: “An overpayment has been identified on your allowance.”\nGOOD: “You were paid too much money. You have to give it back.”\nBAD: “You are entitled to compensation of 200 €.”\nGOOD: “They owe you 200 €.”</string>
+
+    <!-- Appended after the document, closest to generation: the instruction the model follows best. -->
+    <string name="prompt_langue" translatable="false">Write every field of the JSON in %1$s.</string>
+    <!-- Online (Google Gemini) -->
+    <string name="progression_en_ligne">Reading your document online… %1$d %%</string>
+    <string name="progression_note_en_ligne">Online, by Google Gemini. Your personal details were removed first.</string>
+    <string name="badge_en_ligne">☁️ Read online by Google Gemini</string>
+    <plurals name="note_masquage">
+        <item quantity="one">🔒 1 piece of personal information was removed before sending</item>
+        <item quantity="other">🔒 %1$d pieces of personal information were removed before sending</item>
+    </plurals>
+    <string name="erreur_trop_de_demandes">A lot of people are using DecodeMe right now. Try again in a minute.</string>
+    <string name="erreur_pas_internet">There is no internet. Connect to the internet, then try again.</string>
+    <string name="erreur_cle">DecodeMe cannot reach its AI right now. This is our fault, not yours. Try again later.</string>
+
+    <!-- Agreement before the first sending -->
+    <string name="accord_titre">Your text goes online</string>
+    <string name="accord_message">To explain your document, DecodeMe sends its text to Google Gemini, an AI on the internet.\n\nBefore sending, your personal details (bank account, email, phone, ID numbers) are hidden.\n\nDecodeMe does not keep your text.</string>
+    <string name="accord_accepter">Accept</string>
+    <string name="accord_annuler">Cancel</string>
+
+    <string name="reglages_confidentialite">To explain your letters, DecodeMe sends their text to Google Gemini, an AI on the internet. Before sending, your personal details (bank account, email, phone, ID numbers) are hidden on your phone. Photos and files stay on your phone: only the text is sent.\n\nDecodeMe does not keep your text. Names or addresses written in the text may still be sent: remove them if you want.\n\nThe app is free thanks to advertising.</string>
+</resources>

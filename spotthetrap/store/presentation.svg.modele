@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500" font-family="DejaVu Sans">
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#23446E"/><stop offset="1" stop-color="#162C49"/>
+    </linearGradient>
+    <filter id="ombre" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="500" fill="url(#fond)"/>
+
+  <!-- Icône (même dessin que l'appli) -->
+  <g transform="translate(40,34) scale(1.35)">
+    <rect x="26" y="22" width="40" height="54" rx="4" fill="#FFFFFF"/>
+    <rect x="32" y="30" width="26" height="3.5" rx="1.75" fill="#9AA8BC"/>
+    <rect x="32" y="38" width="28" height="3.5" rx="1.75" fill="#9AA8BC"/>
+    <rect x="32" y="46" width="14" height="3.5" rx="1.75" fill="#9AA8BC"/>
+    <line x1="74" y1="74" x2="84" y2="84" stroke="#F29A2E" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="62" cy="62" r="17" fill="#FFF4E3" stroke="#F29A2E" stroke-width="5"/>
+    <line x1="65" y1="47.5" x2="65" y2="51" stroke="#5F6B7A" stroke-width="1.6"/>
+    <circle cx="65" cy="53" r="2.4" fill="none" stroke="#D93025" stroke-width="2.4"/>
+    <path d="M65,55.5 V65 a7,7 0 0 1 -14,0 V61" fill="none" stroke="#D93025" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M51,56 L55.8,63.2 L51,61.6 Z M49.2,61.5 L51,56 L52.8,61.5 Z" fill="#D93025"/>
+  </g>
+
+  <text x="72" y="262" font-size="54" font-weight="bold" fill="#FFFFFF">SpotTheTrap</text>
+  <text x="74" y="312" font-size="26" fill="#DCE4EE">@ACCROCHE1@</text>
+  <text x="74" y="346" font-size="26" fill="#DCE4EE">@ACCROCHE2@</text>
+  <text x="74" y="420" font-size="18" font-weight="bold" fill="#F29A2E">@BAS@</text>
+
+  <!-- Carte de résultat -->
+  <g filter="url(#ombre)">
+    <rect x="566" y="70" width="400" height="360" rx="22" fill="#FFFFFF"/>
+  </g>
+  <path d="M588,70 h356 a22,22 0 0 1 22,22 v42 h-400 v-42 a22,22 0 0 1 22,-22 z" fill="#FDEBD9"/>
+  <circle cx="602" cy="112" r="14" fill="#D93025"/>
+  <rect x="599.6" y="102" width="4.8" height="12" rx="2.4" fill="#FFFFFF"/>
+  <circle cx="602" cy="119.5" r="2.6" fill="#FFFFFF"/>
+  <text x="628" y="120" font-size="23" font-weight="bold" fill="#1E1E1E">@TITRE@</text>
+
+  <rect x="590" y="156" width="6" height="66" rx="3" fill="#6A3FA0"/>
+  <text x="612" y="182" font-size="20" font-weight="bold" fill="#1E1E1E">@P1A@</text>
+  <text x="612" y="210" font-size="20" fill="#3A3A3A">@P1B@</text>
+
+  <rect x="590" y="244" width="6" height="66" rx="3" fill="#B3261E"/>
+  <text x="612" y="270" font-size="20" font-weight="bold" fill="#1E1E1E">@P2A@</text>
+  <text x="612" y="298" font-size="20" fill="#3A3A3A">@P2B@</text>
+
+  <rect x="590" y="332" width="6" height="66" rx="3" fill="#1F4E8C"/>
+  <text x="612" y="358" font-size="20" font-weight="bold" fill="#1E1E1E">@P3A@</text>
+  <text x="612" y="386" font-size="20" fill="#3A3A3A">@P3B@</text>
+</svg>

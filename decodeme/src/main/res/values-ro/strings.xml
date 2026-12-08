@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Traduction des libellés de la fiche uniquement (langue de sortie, pas de l'interface :
+     voir Prefs.LANGUES). Non relue par une personne native — à vérifier avant publication. -->
+<resources>
+    <string name="fiche_resume_titre">💡 În rezumat</string>
+    <string name="fiche_points_titre">📌 Puncte importante</string>
+    <string name="fiche_action_titre">⚡ Ce trebuie să faci</string>
+    <string name="fiche_echeance_titre">📅 Termen limită</string>
+    <string name="fiche_montant_titre">💰 Bani</string>
+    <string name="fiche_pas_dechance">Fără termen limită</string>
+    <string name="fiche_pas_montant">Fără bani implicați</string>
+    <plurals name="note_masquage">
+        <item quantity="one">🔒 A fost eliminată 1 informație personală înainte de trimitere</item>
+        <item quantity="few">🔒 Au fost eliminate %1$d informații personale înainte de trimitere</item>
+        <item quantity="other">🔒 Au fost eliminate %1$d de informații personale înainte de trimitere</item>
+    </plurals>
+</resources>

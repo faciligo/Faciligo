@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Traduction des libellés de la fiche uniquement (langue de sortie, pas de l'interface :
+     voir Prefs.LANGUES). Non relue par une personne native — à vérifier avant publication,
+     en particulier les formes plurielles de l'arabe (six catégories grammaticales). -->
+<resources>
+    <string name="fiche_resume_titre">💡 باختصار</string>
+    <string name="fiche_points_titre">📌 النقاط المهمة</string>
+    <string name="fiche_action_titre">⚡ ماذا تفعل</string>
+    <string name="fiche_echeance_titre">📅 الموعد النهائي</string>
+    <string name="fiche_montant_titre">💰 المال</string>
+    <string name="fiche_pas_dechance">لا يوجد موعد نهائي</string>
+    <string name="fiche_pas_montant">لا يوجد مال</string>
+    <plurals name="note_masquage">
+        <item quantity="zero">🔒 لم تُحذف أي معلومة شخصية قبل الإرسال</item>
+        <item quantity="one">🔒 تمت إزالة معلومة شخصية واحدة قبل الإرسال</item>
+        <item quantity="two">🔒 تمت إزالة معلومتين شخصيتين قبل الإرسال</item>
+        <item quantity="few">🔒 تمت إزالة %1$d معلومات شخصية قبل الإرسال</item>
+        <item quantity="many">🔒 تمت إزالة %1$d معلومة شخصية قبل الإرسال</item>
+        <item quantity="other">🔒 تمت إزالة %1$d معلومة شخصية قبل الإرسال</item>
+    </plurals>
+</resources>

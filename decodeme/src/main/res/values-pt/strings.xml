@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Traduction des libellés de la fiche uniquement (langue de sortie, pas de l'interface :
+     voir Prefs.LANGUES). Non relue par une personne native — à vérifier avant publication. -->
+<resources>
+    <string name="fiche_resume_titre">💡 Resumindo</string>
+    <string name="fiche_points_titre">📌 Pontos principais</string>
+    <string name="fiche_action_titre">⚡ O que fazer</string>
+    <string name="fiche_echeance_titre">📅 Prazo</string>
+    <string name="fiche_montant_titre">💰 Dinheiro</string>
+    <string name="fiche_pas_dechance">Sem prazo</string>
+    <string name="fiche_pas_montant">Sem dinheiro envolvido</string>
+    <plurals name="note_masquage">
+        <item quantity="one">🔒 1 informação pessoal foi removida antes do envio</item>
+        <item quantity="other">🔒 %1$d informações pessoais foram removidas antes do envio</item>
+    </plurals>
+</resources>

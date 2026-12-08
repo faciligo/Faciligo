@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Clair seulement : les couleurs sont fixées à la main, un thème DayNight sans palette
+         sombre rendait le texte illisible en mode sombre (vu dans Explique-moi). -->
+    <style name="Theme.SpotTheTrap" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/bleu</item>
+        <item name="colorSecondary">@color/orange</item>
+        <item name="colorOnPrimary">@color/blanc</item>
+        <item name="android:windowBackground">@color/fond</item>
+    </style>
+
+    <style name="TitreFiche">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texte</item>
+    </style>
+
+    <style name="TexteFiche">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/texte</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <!-- Écran de démarrage : l'icône de l'appli sur fond bleu nuit. -->
+    <style name="Theme.SpotTheTrap.Demarrage" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/icone_fond</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.SpotTheTrap</item>
+    </style>
+</resources>

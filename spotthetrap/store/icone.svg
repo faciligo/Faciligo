@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <!-- Idée 1 : la loupe révèle un hameçon caché dans les petites lignes du contrat -->
+  <rect width="108" height="108" fill="#1F3A5F"/>
+  <rect x="26" y="22" width="40" height="54" rx="4" fill="#FFFFFF"/>
+  <rect x="32" y="30" width="26" height="3.5" rx="1.75" fill="#9AA8BC"/>
+  <rect x="32" y="38" width="28" height="3.5" rx="1.75" fill="#9AA8BC"/>
+  <rect x="32" y="46" width="14" height="3.5" rx="1.75" fill="#9AA8BC"/>
+  <line x1="74" y1="74" x2="84" y2="84" stroke="#F29A2E" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="62" cy="62" r="17" fill="#FFF4E3" stroke="#F29A2E" stroke-width="5"/>
+  <!-- fil -->
+  <line x1="65" y1="47.5" x2="65" y2="51" stroke="#5F6B7A" stroke-width="1.6"/>
+  <!-- œil, tige, courbe -->
+  <circle cx="65" cy="53" r="2.4" fill="none" stroke="#D93025" stroke-width="2.4"/>
+  <path d="M65,55.5 V65 a7,7 0 0 1 -14,0 V61" fill="none" stroke="#D93025" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="round"/>
+  <!-- pointe avec ardillon -->
+  <path d="M51,56 L55.8,63.2 L51,61.6 Z" fill="#D93025"/>
+  <path d="M49.2,61.5 L51,56 L52.8,61.5 Z" fill="#D93025"/>
+</svg>

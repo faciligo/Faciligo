@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Seul dossier que l'appareil photo peut remplir : la photo y reste le temps d'être lue. -->
+<paths>
+    <cache-path name="photos" path="photos/" />
+</paths>

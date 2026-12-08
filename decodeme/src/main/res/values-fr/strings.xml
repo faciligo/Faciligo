@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accueil -->
+    <string name="accueil_invite">Colle le texte de ton courrier, ta facture ou ton contrat</string>
+    <string name="accueil_placeholder">Colle le texte ici…</string>
+    <string name="accueil_effacer">Effacer</string>
+    <string name="accueil_bouton">Expliquer</string>
+    <string name="accueil_astuce">Astuce : charge le PDF ou le fichier Word, prends un courrier papier en photo (une photo par page), ou copie le texte d\'un mail et colle-le ici.</string>
+    <string name="accueil_document">📄 Charger un document</string>
+    <string name="accueil_lecture">Je lis…</string>
+    <string name="accueil_document_lu">Document lu. Vérifie le texte, puis appuie sur « Expliquer ».</string>
+    <string name="accueil_document_tronque">Seules les %1$d premières pages sur %2$d ont été lues. Vérifie le texte, puis appuie sur « Expliquer ».</string>
+    <string name="accueil_document_format">Je sais lire les PDF, les fichiers Word (.docx), les images et les fichiers texte.</string>
+    <string name="accueil_document_illisible">Je n\'ai pas réussi à lire ce document. S\'il a un mot de passe, enlève-le, ou copie le texte et colle-le ici.</string>
+    <string name="accueil_photo">📷 Photo</string>
+    <string name="accueil_coller">📋 Coller</string>
+    <string name="accueil_photo_lecture">Je lis la photo…</string>
+    <string name="accueil_photo_rien">Je n\'ai pas trouvé de texte. Prends la photo bien à plat, avec de la lumière.</string>
+    <string name="accueil_photo_page_ajoutee">Page ajoutée. Vérifie le texte, puis appuie sur « Expliquer ».</string>
+    <string name="accueil_presse_papier_vide">Il n\'y a rien à coller. Copie d\'abord le texte.</string>
+    <string name="accueil_reglages">Réglages</string>
+
+    <!-- Fiche de résultat -->
+    <string name="fiche_resume_titre">💡 En résumé</string>
+    <string name="fiche_points_titre">📌 Points clés</string>
+    <string name="fiche_action_titre">⚡ Action à faire</string>
+    <string name="fiche_echeance_titre">📅 Échéance</string>
+    <string name="fiche_montant_titre">💰 Argent</string>
+    <string name="fiche_pas_dechance">Aucune date limite</string>
+    <string name="fiche_pas_montant">Aucun montant</string>
+    <string name="bouton_nouveau">Expliquer un autre courrier</string>
+    <string name="bouton_reessayer">Réessayer</string>
+    <string name="je_decode">Je lis ton document…</string>
+
+    <!-- Erreurs -->
+    <string name="erreur_texte_vide">Colle d\'abord le texte à expliquer.</string>
+    <string name="erreur_generique">Ça n\'a pas marché. Réessaie.</string>
+
+    <!-- Réglages -->
+    <string name="reglages_titre">Réglages</string>
+    <string name="reglages_langue">Langue de la fiche</string>
+    <string name="reglages_langue_systeme">Langue du téléphone (%1$s)</string>
+    <string name="reglages_langue_aide">Le document peut être dans n\'importe quelle langue : la fiche est écrite dans la langue choisie ici.</string>
+    <string name="reglages_langue_interface">Langue de l\'appli</string>
+    <string name="reglages_langue_interface_aide">Menus et boutons. Seules les langues dans lesquelles l\'appli est traduite.</string>
+    <string name="reglages_enregistrer">Enregistrer</string>
+    <string name="reglages_enregistre">Réglages enregistrés</string>
+    <string name="reglages_vider">Effacer le texte en cours</string>
+    <string name="reglages_vide">Texte effacé</string>
+    <string name="reglages_pub">Gérer mes choix de publicité</string>
+    <string name="reglages_apropos">À propos</string>
+    <string name="version">version %1$s (%2$d)</string>
+
+    <!-- Diagnostic (build debug seulement) -->
+    <string name="plantage_titre">Dernier plantage</string>
+    <string name="plantage_copier">Copier</string>
+    <string name="plantage_effacer">Effacer</string>
+    <string name="plantage_copie">Trace copiée</string>
+
+    <!-- Exemple de simplification en français : la version anglaise de values/ sert de
+         repli pour les langues où nous n'en avons pas écrit. -->
+    <string name="prompt_exemple" translatable="false">\n\nVoici la différence attendue :\nMAUVAIS : « Vous disposez d\'un délai de trente jours pour formuler vos observations, à défaut de quoi la décision deviendra exécutoire. »\nBON : « Tu as 30 jours pour répondre si tu n\'es pas d\'accord. Si tu ne dis rien, la décision s\'applique. »\nMAUVAIS : « Un trop-perçu a été constaté sur votre allocation. »\nBON : « On t\'a versé trop d\'argent. Il faut le rendre. »\nMAUVAIS : « Vous avez droit à un dédommagement de 200 €. »\nBON : « On te doit 200 €. »</string>
+    <!-- En ligne (Google Gemini) -->
+    <string name="progression_en_ligne">Je lis ton document en ligne… %1$d %%</string>
+    <string name="progression_note_en_ligne">En ligne, par Google Gemini. Tes infos personnelles ont été cachées avant.</string>
+    <string name="badge_en_ligne">☁️ Lu en ligne par Google Gemini</string>
+    <plurals name="note_masquage">
+        <item quantity="one">🔒 1 information personnelle a été retirée avant l\'envoi</item>
+        <item quantity="other">🔒 %1$d informations personnelles ont été retirées avant l\'envoi</item>
+    </plurals>
+    <string name="erreur_trop_de_demandes">Beaucoup de monde utilise DecodeMe en même temps. Réessaie dans une minute.</string>
+    <string name="erreur_pas_internet">Il n\'y a pas d\'internet. Connecte-toi, puis réessaie.</string>
+    <string name="erreur_cle">DecodeMe n\'arrive pas à joindre son IA pour le moment. C\'est notre faute, pas la tienne. Réessaie plus tard.</string>
+
+    <!-- Accord avant le premier envoi -->
+    <string name="accord_titre">Ton texte part en ligne</string>
+    <string name="accord_message">Pour t\'expliquer ton document, DecodeMe envoie son texte à Google Gemini, une IA sur internet.\n\nAvant l\'envoi, tes infos personnelles (compte bancaire, mail, téléphone, numéros) sont cachées.\n\nDecodeMe ne garde pas ton texte.</string>
+    <string name="accord_accepter">Accepter</string>
+    <string name="accord_annuler">Annuler</string>
+
+    <string name="reglages_confidentialite">Pour t\'expliquer tes courriers, DecodeMe envoie leur texte à Google Gemini, une IA sur internet. Avant l\'envoi, tes infos personnelles (compte bancaire, mail, téléphone, numéros) sont cachées sur ton téléphone. Les photos et les fichiers restent sur ton téléphone : seul le texte part.\n\nDecodeMe ne garde pas ton texte. Un nom ou une adresse écrits dans le texte peuvent quand même partir : enlève-les si tu veux.\n\nL\'appli est gratuite grâce à la publicité.</string>
+</resources>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ProgressBar
+            android:id="@+id/chargement"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/texte_chargement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="@string/je_decode"
+            android:textColor="@color/texte_systeme"
+            android:textStyle="italic" />
+
+        <!-- Une barre qui avance (estimée au temps) occupe l'attente
+             mieux qu'une roue qui tourne sans fin. -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/barre_progression"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:max="100"
+            android:visibility="gone"
+            app:trackCornerRadius="4dp"
+            app:trackThickness="8dp" />
+
+        <!-- Message d'erreur -->
+        <TextView
+            android:id="@+id/texte_erreur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textColor="@color/rouge"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/detail_debug"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:textIsSelectable="true"
+            android:textSize="11sp"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_reessayer"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/bouton_reessayer"
+            android:visibility="gone" />
+
+        <!-- « Lu en ligne par Google Gemini » : rappelé à chaque fois, pas seulement
+             dans les réglages, puisque c'est la question de confidentialité centrale. -->
+        <TextView
+            android:id="@+id/note_moteur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:textColor="@color/texte_systeme"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <!-- Combien d'infos personnelles ont été cachées avant l'envoi. -->
+        <TextView
+            android:id="@+id/note_masquage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:textColor="@color/texte_systeme"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <!-- Le résultat : un verdict, puis les pièges groupés par sorte (posés par le code) -->
+        <LinearLayout
+            android:id="@+id/resultat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <!-- Textes posés par le code, dans la langue du résultat (Prefs.localeSortie) :
+                 pas de android:text ici, qui suivrait la langue de l'interface à la place. -->
+            <TextView
+                android:id="@+id/titre_verdict"
+                style="@style/TitreFiche"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/fond_verdict"
+                android:padding="16dp" />
+
+            <TextView
+                android:id="@+id/aide_verdict"
+                style="@style/TexteFiche"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:id="@+id/liste_pieges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <!-- Toujours affiché : l'appli aide à repérer, elle ne remplace pas une vraie lecture. -->
+            <TextView
+                android:id="@+id/avertissement"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="@color/texte_systeme"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_nouveau"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:text="@string/bouton_nouveau"
+            android:visibility="gone" />
+
+        <!-- Chargée avec le résultat, pas seulement au retour à l'accueil : la pub paie
+             l'appli, sans dépendre de ce que la personne fait après avoir lu son résultat. -->
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/banniere_pub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone"
+            app:adSize="BANNER"
+            app:adUnitId="ca-app-pub-8709593314982933/4740337078" />
+    </LinearLayout>
+</ScrollView>

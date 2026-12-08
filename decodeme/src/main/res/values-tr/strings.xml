@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Traduction des libellés de la fiche uniquement (langue de sortie, pas de l'interface :
+     voir Prefs.LANGUES). Non relue par une personne native — à vérifier avant publication. -->
+<resources>
+    <string name="fiche_resume_titre">💡 Kısaca</string>
+    <string name="fiche_points_titre">📌 Önemli noktalar</string>
+    <string name="fiche_action_titre">⚡ Ne yapmalısın</string>
+    <string name="fiche_echeance_titre">📅 Son tarih</string>
+    <string name="fiche_montant_titre">💰 Para</string>
+    <string name="fiche_pas_dechance">Son tarih yok</string>
+    <string name="fiche_pas_montant">Para yok</string>
+    <!-- Le turc n'a qu'une seule catégorie grammaticale (« other ») : pas de forme « one ». -->
+    <plurals name="note_masquage">
+        <item quantity="other">🔒 Göndermeden önce %1$d kişisel bilgi kaldırıldı</item>
+    </plurals>
+</resources>

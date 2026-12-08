@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Langues dans lesquelles l'INTERFACE est traduite (un values-xx/ par entrée).
+     À ne pas confondre avec Prefs.LANGUES, la liste bien plus large des langues dans
+     lesquelles la fiche peut être rédigée : celle-là ne demande aucune traduction,
+     Gemini s'en charge. -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="fr" />
+</locale-config>

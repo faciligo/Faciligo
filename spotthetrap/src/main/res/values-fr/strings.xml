@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accueil -->
+    <string name="accueil_invite">Vérifie un contrat avant de signer</string>
+    <string name="accueil_placeholder">CGU, bail, devis, abonnement…</string>
+    <string name="accueil_effacer">Effacer</string>
+    <string name="accueil_bouton">Chercher les pièges</string>
+    <string name="accueil_astuce">Avant de signer ou de cocher « J\'accepte » : charge le document, prends chaque page en photo, ou copie le texte et colle-le ici.</string>
+    <string name="accueil_document">📄 Charger un document</string>
+    <string name="accueil_lecture">Je lis…</string>
+    <string name="accueil_document_lu">Document lu. Vérifie le texte, puis appuie sur « Chercher les pièges ».</string>
+    <string name="accueil_document_tronque">Seules les %1$d premières pages sur %2$d ont été lues. Vérifie le texte, puis appuie sur « Chercher les pièges ».</string>
+    <string name="accueil_document_format">Je sais lire les PDF, les fichiers Word (.docx), les images et les fichiers texte.</string>
+    <string name="accueil_document_illisible">Je n\'ai pas réussi à lire ce document. S\'il a un mot de passe, enlève-le, ou copie le texte et colle-le ici.</string>
+    <string name="accueil_photo">📷 Photo</string>
+    <string name="accueil_coller">📋 Coller</string>
+    <string name="accueil_photo_rien">Je n\'ai pas trouvé de texte. Prends la photo bien à plat, avec de la lumière.</string>
+    <string name="accueil_photo_page_ajoutee">Page ajoutée. Vérifie le texte, puis appuie sur « Chercher les pièges ».</string>
+    <string name="accueil_presse_papier_vide">Il n\'y a rien à coller. Copie d\'abord le texte.</string>
+    <string name="accueil_reglages">Réglages</string>
+
+    <!-- Résultat -->
+    <string name="verdict_aucun">✅ Je n\'ai pas trouvé de piège dans ce texte</string>
+    <string name="verdict_aucun_aide">Ça ne veut pas dire qu\'il n\'y en a aucun. Lis quand même les passages sur le prix, la durée et comment arrêter.</string>
+    <plurals name="verdict_pieges">
+        <item quantity="one">⚠️ 1 point à vérifier avant de signer</item>
+        <item quantity="other">⚠️ %1$d points à vérifier avant de signer</item>
+    </plurals>
+    <string name="verdict_pieges_aide">Lis chaque point. Tu peux demander à changer une clause avant de signer, ou choisir une autre offre.</string>
+    <string name="type_engagement">🔁 Engagement et renouvellement</string>
+    <string name="type_frais">💸 Frais et pénalités</string>
+    <string name="type_donnees">🕵️ Tes données personnelles</string>
+    <string name="type_autre">⚠️ Autres choses qui peuvent te coûter</string>
+    <string name="extrait_non_retrouve">Je n\'ai pas retrouvé ces mots exacts dans ton texte : vérifie toi-même.</string>
+    <string name="avertissement">SpotTheTrap t\'aide à repérer les pièges, mais il peut en rater ou se tromper. Ce n\'est pas un avis juridique.</string>
+    <string name="bouton_nouveau">Vérifier un autre texte</string>
+    <string name="bouton_reessayer">Réessayer</string>
+    <string name="je_decode">Je lis ton texte…</string>
+
+    <!-- Erreurs -->
+    <string name="erreur_texte_vide">Charge d\'abord un document, ou colle le texte à vérifier.</string>
+    <string name="erreur_trop_long">Ce texte est trop long (%1$d caractères, %2$d au plus). Garde seulement les parties sur le prix, la durée, comment arrêter et tes données personnelles.</string>
+    <string name="erreur_generique">Ça n\'a pas marché. Réessaie.</string>
+
+    <!-- Réglages -->
+    <string name="reglages_titre">Réglages</string>
+    <string name="reglages_langue">Langue des explications</string>
+    <string name="reglages_langue_systeme">Langue du téléphone (%1$s)</string>
+    <string name="reglages_langue_aide">Le document peut être dans n\'importe quelle langue : les explications sont écrites dans la langue choisie ici. Les citations restent telles qu\'elles sont dans le document.</string>
+    <string name="reglages_langue_interface">Langue de l\'appli</string>
+    <string name="reglages_langue_interface_aide">Menus et boutons. Seules les langues dans lesquelles l\'appli est traduite.</string>
+    <string name="reglages_enregistrer">Enregistrer</string>
+    <string name="reglages_enregistre">Réglages enregistrés</string>
+    <string name="reglages_vider">Effacer le texte en cours</string>
+    <string name="reglages_vide">Texte effacé</string>
+    <string name="reglages_pub">Gérer mes choix de publicité</string>
+    <string name="reglages_apropos">À propos</string>
+    <string name="version">version %1$s (%2$d)</string>
+
+    <!-- Diagnostic (build debug seulement) -->
+    <string name="plantage_titre">Dernier plantage</string>
+    <string name="plantage_copier">Copier</string>
+    <string name="plantage_effacer">Effacer</string>
+    <string name="plantage_copie">Trace copiée</string>
+
+    <!-- Exemple d'explications en français : c'est lui qui fait répondre l'IA en
+         français et avec le tutoiement, bien plus que la consigne. -->
+    <string name="prompt_exemple" translatable="false">\n\nVoici la différence attendue dans « explication » :\nMAUVAIS : « Le présent contrat est reconduit tacitement par périodes successives de douze mois. »\nBON : « Si tu oublies d\'arrêter, le contrat repart pour un an de plus, et tu continues à payer. »\nMAUVAIS : « Toute résiliation anticipée donnera lieu au versement d\'une indemnité. »\nBON : « Si tu arrêtes avant la fin, tu payes tous les mois qui restent. »\nMAUVAIS : « Vos données pourront être communiquées à nos partenaires commerciaux. »\nBON : « Ils peuvent donner tes infos à d\'autres entreprises, qui pourront t\'envoyer de la pub. »</string>
+    <!-- En ligne (Google Gemini) -->
+    <string name="progression_en_ligne">Je lis ton texte en ligne… %1$d %%</string>
+    <string name="progression_note_en_ligne">En ligne, par Google Gemini. Tes infos personnelles ont été cachées avant.</string>
+    <string name="badge_en_ligne">☁️ Lu en ligne par Google Gemini</string>
+    <plurals name="note_masquage">
+        <item quantity="one">🔒 1 information personnelle a été retirée avant l\'envoi</item>
+        <item quantity="other">🔒 %1$d informations personnelles ont été retirées avant l\'envoi</item>
+    </plurals>
+    <string name="erreur_trop_de_demandes">Beaucoup de monde utilise SpotTheTrap en même temps. Réessaie dans une minute.</string>
+    <string name="erreur_pas_internet">Il n\'y a pas d\'internet. Connecte-toi, puis réessaie.</string>
+    <string name="erreur_cle">SpotTheTrap n\'arrive pas à joindre son IA pour le moment. C\'est notre faute, pas la tienne. Réessaie plus tard.</string>
+
+    <!-- Accord avant le premier envoi -->
+    <string name="accord_titre">Ton texte part en ligne</string>
+    <string name="accord_message">Pour vérifier ton texte, SpotTheTrap l\'envoie à Google Gemini, une IA sur internet.\n\nAvant l\'envoi, tes infos personnelles (compte bancaire, mail, téléphone, numéros) sont cachées.\n\nSpotTheTrap ne garde pas ton texte.</string>
+    <string name="accord_accepter">Accepter</string>
+    <string name="accord_annuler">Annuler</string>
+
+    <string name="reglages_confidentialite">Pour vérifier tes textes, SpotTheTrap les envoie à Google Gemini, une IA sur internet. Avant l\'envoi, tes infos personnelles (compte bancaire, mail, téléphone, numéros) sont cachées sur ton téléphone. Les photos et les fichiers restent sur ton téléphone : seul le texte part.\n\nSpotTheTrap ne garde pas ton texte. Un nom ou une adresse écrits dans le texte peuvent quand même partir : enlève-les si tu veux.\n\nL\'appli est gratuite grâce à la publicité.</string>
+</resources>

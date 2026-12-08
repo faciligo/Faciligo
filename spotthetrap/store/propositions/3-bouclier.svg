@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="432" height="432">
+  <!-- Idée 3 : un bouclier (protection) avec une loupe -->
+  <rect width="108" height="108" rx="24" fill="#1F3A5F"/>
+  <path d="M54,22 L80,31 V52 C80,69 68,80 54,86 C40,80 28,69 28,52 V31 Z" fill="#FFFFFF"/>
+  <path d="M54,22 L80,31 V52 C80,69 68,80 54,86 Z" fill="#E3E9F1"/>
+  <circle cx="51" cy="50" r="11" fill="none" stroke="#F29A2E" stroke-width="5"/>
+  <line x1="59" y1="58" x2="66" y2="65" stroke="#F29A2E" stroke-width="6" stroke-linecap="round"/>
+  <rect x="49.3" y="43" width="3.4" height="8" rx="1.7" fill="#D93025"/>
+  <circle cx="51" cy="55.3" r="1.9" fill="#D93025"/>
+</svg>

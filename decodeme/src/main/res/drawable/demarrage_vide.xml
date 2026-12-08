@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône vide pour l'écran de démarrage du système : Android 12+ la limite à un petit rond,
+     trop petit pour l'image. L'image est affichée en grand par l'accueil juste après. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@android:color/transparent" />
+</shape>
